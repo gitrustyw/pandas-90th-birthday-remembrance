@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 90th Birthday, Panda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:        #faf7f2;
+    --bg-alt:    #f3ede3;
+    --text:      #2d2926;
+    --text-soft: #5a514a;
+    --accent:    #8b6e52;
+    --accent-lt: #c4a882;
+    --link:      #4a7fa5;
+    --rule:      #d8cfc4;
+    --serif:     'Lora', Georgia, serif;
+    --sans:      'Source Sans 3', system-ui, sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 18px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--bg-alt);
+    padding: 64px 24px 56px;
+    text-align: center;
+    border-bottom: 2px solid var(--rule);
+  }
+  .hero-eyebrow {
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 6vw, 3.6rem);
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+  .hero-sub {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--text-soft);
+    margin-bottom: 40px;
+  }
+  .hero-photo {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+  .hero-photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.2);
+  }
+
+  /* LAYOUT */
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* SECTIONS */
+  section {
+    padding: 56px 0 48px;
+    border-bottom: 1px solid var(--rule);
+  }
+  section:last-of-type { border-bottom: none; }
+
+  .section-label {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-lt);
+    margin-bottom: 8px;
+    display: block;
+  }
+  h2 {
+    font-family: var(--serif);
+    font-size: clamp(1.5rem, 3.5vw, 2rem);
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.2;
+    margin-bottom: 28px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--rule);
+  }
+
+  /* TYPOGRAPHY */
+  p {
+    margin-bottom: 1.2em;
+    color: var(--text);
+  }
+  p:last-child { margin-bottom: 0; }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  a:hover { color: var(--accent); }
+
+  strong { font-weight: 600; }
+
+  /* PHOTO LAYOUTS */
+  .photo-full { margin: 32px 0; }
+  .photo-full img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+  }
+
+  .photo-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 32px 0;
+  }
+  .photo-pair img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+  }
+
+  .photo-float-right {
+    float: right;
+    margin: 4px 0 20px 24px;
+    width: 42%;
+  }
+  .photo-float-right img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+  }
+  .clearfix::after { content: ''; display: table; clear: both; }
+
+  figcaption {
+    font-size: 0.82rem;
+    color: var(--text-soft);
+    font-style: italic;
+    margin-top: 8px;
+    line-height: 1.45;
+    text-align: center;
+  }
+
+  figure { margin: 0; }
+
+  /* LINK CARDS */
+  .link-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--bg-alt);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 20px 0;
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .link-card:hover {
+    border-left-color: var(--link);
+    background: #ece7de;
+    color: var(--text);
+  }
+  .link-card .lc-icon { font-size: 1.5rem; flex-shrink: 0; }
+  .link-card .lc-label {
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: block;
+    color: var(--link);
+  }
+  .link-card .lc-desc { font-size: 0.85rem; color: var(--text-soft); margin-top: 2px; }
+
+  /* PULL QUOTE */
+  .pull-quote {
+    border-left: 4px solid var(--accent-lt);
+    padding: 16px 24px;
+    margin: 32px 0;
+    background: var(--bg-alt);
+    border-radius: 0 6px 6px 0;
+  }
+  .pull-quote p {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--text);
+    margin: 0;
+  }
+
+  /* MEMORIAL */
+  .memorial {
+    background: #ede8df;
+    border-radius: 8px;
+    padding: 40px 44px;
+    margin-top: 16px;
+  }
+  .memorial-byline {
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    font-style: italic;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #cec4b6;
+  }
+  .memorial p {
+    font-size: 0.97rem;
+    line-height: 1.75;
+    margin-bottom: 1.1em;
+    color: #3a342e;
+  }
+  .memorial p:last-child { margin-bottom: 0; }
+
+  /* BIRTHDAY SIGN-OFF */
+  .birthday-close {
+    text-align: center;
+    padding: 56px 24px 48px;
+    border-top: 2px solid var(--rule);
+    border-bottom: 2px solid var(--rule);
+    margin: 0;
+    background: var(--bg-alt);
+  }
+  .birthday-close .close-text {
+    font-family: var(--serif);
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+  .birthday-close .close-date {
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    color: var(--text-soft);
+    letter-spacing: 0.05em;
+  }
+
+  /* FOOTER */
+  footer {
+    background: #2d2926;
+    color: #b0a89e;
+    text-align: center;
+    padding: 24px;
+    font-size: 0.82rem;
+  }
+
+  /* TRACK LIST */
+  .track-list {
+    background: var(--bg-alt);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin: 12px 0 20px;
+  }
+  .track-list-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+  .track {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .track:last-child { border-bottom: none; }
+  .track-name {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 0.95rem;
+    color: var(--text);
+    flex: 0 0 160px;
+  }
+  .track audio {
+    flex: 1;
+    height: 36px;
+    min-width: 0;
+  }
+
+    /* VIDEO EMBED */
+  .video-embed {
+    margin: 32px 0;
+  }
+  .video-embed iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 4px;
+    display: block;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+  }
+  .video-caption {
+    font-size: 0.82rem;
+    color: var(--text-soft);
+    font-style: italic;
+    margin-top: 8px !important;
+    margin-bottom: 0 !important;
+    text-align: center;
+    line-height: 1.45;
+  }
+
+    /* PHOTO BOOTH STRIP LAYOUT */
+  .photo-strip-layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin: 32px 0;
+  }
+  .photo-strip-sidebar {
+    flex: 0 0 170px;
+  }
+  .photo-strip-sidebar img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+  }
+  .photo-strip-sidebar figcaption {
+    margin-top: 8px;
+  }
+  .photo-strip-content {
+    flex: 1;
+    min-width: 0;
+  }
+  .photo-strip-content > p:first-child {
+    margin-top: 0;
+  }
+
+    /* NEWS CLIPPING */
+  .news-clipping {
+    background: var(--bg-alt);
+    border-left: 4px solid var(--accent-lt);
+    border-radius: 0 6px 6px 0;
+    padding: 16px 20px 14px;
+    margin: 24px 0;
+  }
+  .news-clipping p {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: var(--text);
+    margin-bottom: 10px;
+  }
+  .news-clipping cite {
+    font-size: 0.78rem;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--text-soft);
+    text-transform: uppercase;
+  }
+  .news-clipping cite a {
+    color: var(--text-soft);
+  }
+  .news-clipping cite a:hover {
+    color: var(--link);
+  }
+
+    /* NATURAL HEIGHT PHOTO PAIR */
+  .photo-pair-natural img {
+    height: auto !important;
+    aspect-ratio: 2 / 3;
+  }
+
+  /* 2x2 PHOTO GRID */
+  .photo-grid-2x2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 32px 0;
+  }
+  .photo-grid-2x2 figure img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+  }
+
+    /* RESPONSIVE */
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .hero { padding: 44px 16px 40px; }
+    .hero-photos img { width: 140px; height: 170px; }
+    .container { padding: 0 16px; }
+    .photo-pair { grid-template-columns: 1fr; }
+    .photo-float-right { float: none; width: 100%; margin: 0 0 20px 0; }
+    .memorial { padding: 28px 20px; }
+  }
+
+  /* LIGHTBOX */
+  .lightbox-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.92);
+    z-index: 1000;
+    cursor: zoom-out;
+    align-items: center;
+    justify-content: center;
+  }
+  .lightbox-overlay.active {
+    display: flex;
+  }
+  .lightbox-overlay img {
+    max-width: 94vw;
+    max-height: 94vh;
+    object-fit: contain;
+    border-radius: 3px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.6);
+  }
+  .lightbox-close {
+    position: fixed;
+    top: 16px;
+    right: 20px;
+    color: #fff;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+    opacity: 0.8;
+    font-family: sans-serif;
+    user-select: none;
+  }
+  .lightbox-close:hover { opacity: 1; }
+  figure img { cursor: zoom-in; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-eyebrow">March 7th &middot; A Family Remembrance</div>
+  <h1>Happy 90th Birthday, Panda</h1>
+  <p class="hero-sub">Peter Williams &middot; 1936 &ndash; 1994</p>
+  <div class="hero-photo">
+    <img src="images/hero.jpg" alt="Panda">
+  </div>
+</header>
+
+<!-- INTRO -->
+<div class="container">
+<section>
+  <span class="section-label">Introduction</span>
+  <h2>Remembering Panda at 90</h2>
+
+  <p>March 7th would have been Panda&rsquo;s 90th birthday. For his 80th I compiled a bunch of photos and background info that I shared in a Google Doc &ndash; yep, surprisingly Google Docs has been around for more than a decade. I've updated that info and transformed it into a more interactive webpage.</p>
+
+  <p>I&rsquo;ve added some more details to this write-up including some of the less positive twists and turns his life took. I guess I&rsquo;m old enough and you guys are old enough now that this more complete story seems appropriate &ndash; rather than just the highlights.</p>
+
+  <p>He died in January of 1994 after battling cancer of the bile duct. He got to know Ryan for two years and Cal as a newborn.</p>
+
+  <div class="photo-grid-2x2">
+    <figure>
+      <img src="images/image28.jpg" alt="Panda with Ryan">
+    </figure>
+    <figure>
+      <img src="images/image26.jpg" alt="Panda with Ryan">
+    </figure>
+    <figure>
+      <img src="images/image37.jpg" alt="Panda with Ryan">
+    </figure>
+    <figure>
+      <img src="images/image5.jpg" alt="Panda with Ryan">
+    </figure>
+  </div>
+</section>
+</div>
+
+<!-- HIGH SCHOOL -->
+<div class="container">
+<section>
+  <span class="section-label">New Canaan &middot; The Early Years</span>
+  <h2>High School &amp; First Inventions</h2>
+
+  <p>Panda attended New Canaan High School. He was very outgoing and President of his class. He met mom in 7th grade and they were an item from then on. Although he ran track and played football, music was his passion and he became a very talented, self-taught clarinet player with a special interest in Dixieland jazz.</p>
+
+  <p>He also experimented with electronic projects including ham radio and hobby kits. There&rsquo;s a story my mom tells about dad riding around on his bike and scrambling neighbors&rsquo; televisions just for fun. I&rsquo;m not sure if that&rsquo;s entirely true, but I bet he at least tried.</p>
+
+  <div class="photo-pair">
+    <figure>
+      <img src="images/image3.png" alt="High school years">
+      <figcaption>High school years in New Canaan</figcaption>
+    </figure>
+    <figure>
+      <img src="images/image4.png" alt="Football at New Canaan High School" style="object-position: top;">
+      <figcaption>Playing football at New Canaan High School</figcaption>
+    </figure>
+  </div>
+
+  <p>One of his high school projects was building a unique mosquito repeller that used sound waves. Bunga said that worked pretty well. Somehow she remembered that he worked with William Offenhauser &ndash; and sure enough:</p>
+
+  <blockquote class="news-clipping">
+    <p>WASHINGTON, Nov. 21 &mdash; A mosquito trap patented this week entices the male insect by broadcasting the siren song of the female of the species. Apparatus for recording the sounds of the lady mosquito and for playing them over and over to lure the males was invented by Dr. Morton C. Kahn, a New York physician, and William H. Offenhauser Jr., an electronics engineer of New Canaan, Conn. They did the research under a grant from the Marcelle and Edwin M. Fleischmann Foundation, Inc., of Baltimore. The trap has been demonstrated in Florida and elsewhere, reportedly with success.</p>
+    <cite><a href="https://www.nytimes.com/1958/11/22/archives/male-mosquitoes-bite-the-dust-trapped-by-sounds-of-females-variety.html" target="_blank">The New York Times, November 22, 1958</a></cite>
+  </blockquote>
+</section>
+</div>
+
+<!-- YALE -->
+<div class="container">
+<section>
+  <span class="section-label">New Haven &middot; 1953&ndash;1957</span>
+  <h2>Yale &amp; Eli&rsquo;s Chosen Six</h2>
+
+  <p>He moved on to Yale because in those days, that was sort of an automatic when his father, grandfather, and great-grandfather were all alums. But he had done well academically so it wasn&rsquo;t entirely due to legacy status.</p>
+
+  <p>At Yale, he played in a Dixieland band called <strong>Eli&rsquo;s Chosen Six</strong> (<a href="https://en.wikipedia.org/wiki/Eli%27s_Chosen_Six" target="_blank">Wikipedia</a>). They played at a bunch of colleges, toured Europe in a van one summer, and were invited to play at Carnegie Hall for an &ldquo;Ivy League Jazz Night&rdquo; along with the band from Princeton. After dad graduated, Eli&rsquo;s Chosen Six continued to play concerts including the Newport Jazz Festival and was featured in a film called <a href="https://en.wikipedia.org/wiki/Jazz_on_a_Summer%27s_Day" target="_blank"><em>Jazz on a Summer&rsquo;s Day</em></a>.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image29.jpg" alt="Eli's Chosen Six at Yale">
+      <figcaption>Eli&rsquo;s Chosen Six &ndash; the Yale Dixieland band</figcaption>
+    </figure>
+  </div>
+
+  <p>They also recorded an album in 1956. With my recent acquisition of a turntable, I converted all of the songs to mp3s.</p>
+
+  <a class="link-card" href="https://www.dropbox.com/scl/fo/s78fy9jqkpa9o1biurvn5/ADoAcFRhq9A6PhSSWJUlt4w?rlkey=0myxu6dncjtqiak90dwu691o1&st=2ylghj6r&dl=0" target="_blank">
+    <span class="lc-icon">&#127925;</span>
+    <div>
+      <span class="lc-label">Listen: Eli&rsquo;s Chosen Six &ndash; 1956 Album</span>
+      <div class="lc-desc">All songs converted to mp3 and available on Dropbox</div>
+    </div>
+  </a>
+
+  <div class="track-list">
+    <div class="track-list-label">A few tracks from the album:</div>
+    <div class="track">
+      <span class="track-name">Wolverine Blues</span>
+      <audio controls preload="none">
+        <source src="https://www.dropbox.com/scl/fi/bb8ocnsear0gxt594kuwr/Wolverine-Blues.MP3?rlkey=ioixjr14ujo7xrjb8n7dfi3ep&st=qrmeofyu&raw=1" type="audio/mpeg">
+      </audio>
+    </div>
+    <div class="track">
+      <span class="track-name">Ugly Chile</span>
+      <audio controls preload="none">
+        <source src="https://www.dropbox.com/scl/fi/3f0iw52wvhc7d6oo5qlgf/Ugly-Chile.MP3?rlkey=wajxf4ux1v9ui45fa65r47h1u&st=f10ajo2z&raw=1" type="audio/mpeg">
+      </audio>
+    </div>
+    <div class="track">
+      <span class="track-name">Bull Dog</span>
+      <audio controls preload="none">
+        <source src="https://www.dropbox.com/scl/fi/610koepl0m8v2esxdgvw3/Bull-Dog.MP3?rlkey=3dvhzayq860im4uyqzdc4ba78&st=ae2dlp14&raw=1" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <div class="photo-pair">
+    <figure>
+      <img src="images/image6.jpg" alt="Album recording session">
+      <figcaption>Recording the 1956 album</figcaption>
+    </figure>
+    <figure>
+      <img src="images/image36.jpg" alt="The band">
+      <figcaption>Eli&rsquo;s Chosen Six</figcaption>
+    </figure>
+  </div>
+
+  <p>One of his bandmates, Roswell &ldquo;Roz&rdquo; Rudd, went on to become a very highly regarded jazz trombone player. Another member, <strong>Lee Lorenz</strong>, became a well-known cartoonist for the New Yorker.</p>
+
+  <div class="photo-pair">
+    <figure>
+      <img src="images/image18.png" alt="Roswell Rudd">
+      <figcaption>Roswell &ldquo;Roz&rdquo; Rudd &ndash; renowned jazz trombonist</figcaption>
+    </figure>
+    <figure>
+      <img src="images/image23.png" alt="Lee Lorenz New Yorker cartoon" style="object-fit: contain; background: #f3ede3;">
+      <figcaption>A Lee Lorenz cartoon &ndash; New Yorker cartoonist and Chosen Six cornetist</figcaption>
+    </figure>
+  </div>
+
+  <p><strong>Dick Voigt</strong>, the piano player, is credited with forming the band and he remained one of dad&rsquo;s best friends until he died. In fact, he and his wife Elizabeth cared for him as he received treatments for cancer. The memorial that Dick wrote is included at the bottom of this page.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image27.png" alt="Dick Voigt">
+      <figcaption>Dad and Lee Lorenz at our Rehearsal Dinner 11/6/87</figcaption>
+    </figure>
+  </div>
+
+  <p>A variation of this band including Lee, Dick, and dad played for our rehearsal dinner at a firehouse near Hamburg Cove, where mom&rsquo;s grandfather had a house on the Connecticut River.</p>
+
+  <a class="link-card" href="https://photos.app.goo.gl/pV7WjQbVzVNswGMJ7" target="_blank">
+    <span class="lc-icon">&#127909;</span>
+    <div>
+      <span class="lc-label">Watch: Rehearsal Dinner Performance</span>
+      <div class="lc-desc">Full video &ndash; Dad, Dick, and Lee playing the firehouse near Hamburg Cove</div>
+    </div>
+  </a>
+</section>
+</div>
+
+<!-- MARRIAGE & ARMY -->
+<div class="container">
+<section>
+  <span class="section-label">1957&ndash;1960</span>
+  <h2>Marriage, Maine &amp; the Army</h2>
+
+  <p>After dad graduated from Yale and Bunga graduated from Goucher (in Baltimore) they got married on July 6, 1957. I have no idea how they coordinated a wedding in such a short time, but that was more common back then. They were married at St. Luke&rsquo;s Church in Darien - yes, the same church where Grandbob&rsquo;s memorial service was held  &mdash; and their reception was held at the Darien Community House in Darien.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image30.jpg" alt="Wedding reception">
+      <figcaption>Dad camping in Maine during their honeymoon.</figcaption>
+    </figure>
+  </div>
+
+  <p>They went to Bar Harbor, Maine for their honeymoon. Unfortunately for mom, dad was in charge of the honeymoon planning &mdash; they had one tent, two sleeping bags, and some cooking equipment a kind local grocer loaned to them. If you look closely you&rsquo;ll see he had a six-pack of Schlitz ready for dinner.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image40.jpg" alt="1956 Chevy in Easter Egg Robin Hood Blue">
+      <figcaption>Dad&rsquo;s 1956 Chevy &ndash; Likely what they drove to Maine.</figcaption>
+    </figure>
+  </div>
+
+  <p>Dad enlisted in the army through ROTC after Yale and was stationed initially in Monmouth, New Jersey and then at Fort Ord near Monterey, California. On September 14, 1958, Shaler, then Susan Ann, was born while he was stationed there. He worked primarily for the Signal Corps &ndash; handling communications &ndash; and was able to utilize his engineering training. He never participated in any missions or served overseas.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image8.jpg" alt="Army and early family years">
+      <figcaption>Early home projects.</figcaption>
+    </figure>
+  </div>
+</section>
+</div>
+
+<!-- BUILDING A FAMILY -->
+<div class="container">
+<section>
+  <span class="section-label">Long Island &rarr; Wilton &rarr; Newtown</span>
+  <h2>Building a Family</h2>
+
+  <p>When he was done with his army assignment, sometime in 1959 or 1960, he and mom moved to Long Island. He took a job with a company called Airborne Instruments and at the same time took night classes at Brooklyn Polytechnic (now part of NYU), eventually receiving his master&rsquo;s in electrical engineering.</p>
+
+  <p>While on Long Island, they welcomed me into the family. I was born in Huntington Hospital on April 22, 1961.</p>
+
+  <div class="photo-strip-layout clearfix">
+    <div class="photo-strip-sidebar">
+      <figure>
+        <img src="images/image11.jpg" alt="Photo booth strip">
+        <figcaption>Photo booth fun</figcaption>
+      </figure>
+    </div>
+    <div class="photo-strip-content">
+      <p>After Long Island, they moved to Wilton, Connecticut (about 1962) when dad took a job with Norden Systems. Tim was born on October 2, 1965 at Norwalk Hospital.</p>
+      <div class="photo-pair" style="margin-top:20px;">
+        <figure>
+          <img src="images/image14.jpg" alt="Family in Wilton">
+          <figcaption>Dad and newly-born Tim</figcaption>
+        </figure>
+        <figure>
+          <img src="images/image31.jpg" alt="The family together">
+          <figcaption>Dad gives Rusty a taste-test</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <p>In 1970 we moved to Lake Road in Newtown. Mom and dad found the lakeside property and built a deck house. We lived for a year in 1969 with my grandmother in New Canaan while the house was being built, but once there was a roof, we&rsquo;d camp out in the not-yet-completed house just for fun.</p>
+
+  <p>In Newtown, dad hosted jam sessions at our house every Labor Day.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image38.png" alt="Labor Day jam session in Newtown">
+      <figcaption>The annual Labor Day jam session &ndash; Newtown, 1970s</figcaption>
+    </figure>
+  </div>
+
+  <p>The three of us inherited dad&rsquo;s love of music. Tim played guitar and composed songs and eventually wrote plays. Shaler played flute and pursued creative writing. I played drums primarily but picked up guitar and piano midway through high school. Oddly, I don&rsquo;t recall dad ever actively pushing our musical pursuits &ndash; we just absorbed it. I think this photo was from Christmas time when we went around the neighborhood playing carols.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image13.jpg" alt="Christmas caroling">
+      <figcaption>Playing music in the kitchen in Newtown.</figcaption>
+    </figure>
+  </div>
+
+  <p>Dad taught us a lot about the outdoors and fishing. The picture below is me with dad and Hop Rudd &ndash; Roz Rudd&rsquo;s father &ndash; in Salisbury, CT. While Hop and dad could fly fish, I was still meat fishing but proud of my catch.</p>
+
+  <div class="photo-pair">
+    <figure>
+      <img src="images/image12.jpg" alt="Fishing with dad and Hop Rudd">
+      <figcaption>Fishing in Salisbury, CT with dad and Hop Rudd</figcaption>
+    </figure>
+    <figure>
+      <img src="images/image15.jpg" alt="The proud catch">
+      <figcaption>Proud of that catch</figcaption>
+    </figure>
+  </div>
+</section>
+</div>
+
+<!-- THE INVENTOR -->
+<div class="container">
+<section>
+  <span class="section-label">The Gadget Maker</span>
+  <h2>The Inventor</h2>
+
+  <p>My dad was also a major geek. He&rsquo;d impress family and friends with his home-made electronic gadgets. This is my grandmother, MyMy, testing out his dual-headphone connection box with one of her friends.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image7.jpg" alt="MyMy testing the dual headphone box">
+      <figcaption>MyMy (grandmother) and a friend trying out the dual-headphone connection box</figcaption>
+    </figure>
+  </div>
+
+  <p>One of his amazing inventions was the <strong>first-ever wireless home audio</strong>. He devised a way to transmit a signal to speakers and headphones through aluminum foil placed under the rugs in the living room. This is our neighbor &ldquo;Captain Andy&rdquo; from Wilton experiencing the system:</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image35.jpg" alt="Captain Andy demonstrating wireless audio">
+      <figcaption>&ldquo;Captain Andy&rdquo; from Wilton, experiencing the wireless home audio system</figcaption>
+    </figure>
+  </div>
+
+  <p>Another inventive thing he did with Shaler and me was a &ldquo;talkie&rdquo; video. Back then the only way to make a movie was with an 8mm camera which had no audio. Dad rigged up a way for Shaler to narrate my first attempt at skiing with a walkie-talkie that he somehow sync&rsquo;d up with the video once it was developed.</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/luc7CFDBfu0" title="Talkie Video &mdash; 8mm film with walkie-talkie narration, ~1966" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <p class="video-caption">&ldquo;Talkie&rdquo; Video &mdash; Shaler narrates Rusty&rsquo;s first ski attempt via walkie-talkie, sync&rsquo;d with 8mm film, around 1966</p>
+  </div>
+
+  <p>He also invented a <strong>phone dimmer</strong> that reduced the stereo volume automatically when the phone rang. In the late &rsquo;50s he invented the <strong>&ldquo;Sue&rsquo;s-a-phone&rdquo;</strong> &mdash; a baby monitor that let them go to dinner at a neighbor&rsquo;s house and hear if Shaler woke up. And he built a <strong>fish finder that used sound waves</strong>. Bunga said many of the fishermen in Norwalk harbor used the device.</p>
+</section>
+</div>
+
+<!-- COMPUTER OPTICS & JAPAN -->
+<div class="container">
+<section>
+  <span class="section-label">1969 &rarr; Japan</span>
+  <h2>Computer Optics &amp; Seiko</h2>
+
+  <p>In about 1969 he became one of the founders of a company called <strong>Computer Optics</strong>. He was their VP of Engineering and developed a better monitor for early computers.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image10.jpg" alt="Computer Optics early monitor, around 1970">
+      <figcaption>A screenshot from about 1970 &mdash; Computer Optics&rsquo; early computer monitor technology</figcaption>
+    </figure>
+  </div>
+
+  <p>The company started in a small office in Bethel, CT, then took in significant investment. They did well for a few years and then ran low on money. They filed for bankruptcy protection and eventually sold the company to Seiko-Epson. Ironically, I used an Epson scanner to upload several of these slides. <em>A small part of Epson&rsquo;s DNA came from Computer Optics.</em></p>
+
+  <div class="photo-pair">
+    <figure>
+      <img src="images/image1.jpg" alt="Computer Optics era">
+      <figcaption>Computer Optics Corporate Headquarters in Bethel, CT</figcaption>
+    </figure>
+    <figure>
+      <img src="images/image17.jpg" alt="Japan transition">
+      <figcaption>With Mr. Miwah in the classic VW camper van. (You can see that we were as cooperative with photo-taking as you guys.)</figcaption>
+    </figure>
+  </div>
+
+  <p>During the transition to Seiko he worked in Japan for several months, and Seiko representatives came to visit us for an extended period. One of Seiko&rsquo;s executives, Mr. Miwah, loved to fish on the lake and explore the area with us.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image34.jpg" alt="Mr. Miwah in the VW camper van">
+      <figcaption>The Japan chapter begins</figcaption>
+    </figure>
+  </div>
+
+  <p>After this experience we adopted some of the Japanese culture dad discovered &mdash; it&rsquo;s when the shabu shabu dinners started.</p>
+
+  <div class="photo-pair">
+    <figure>
+      <img src="images/image20.jpg" alt="Japanese cultural influence" style="object-position: top;">
+      <figcaption>Embracing Japanese traditions</figcaption>
+    </figure>
+    <figure>
+      <img src="images/image24.jpg" alt="The first Audi">
+      <figcaption>Enjoying Shabu Shabu dinner in Newtown</figcaption>
+    </figure>
+  </div>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image9.jpg" alt="We owned the first Audi I ever saw in the US &ndash; everyone thought it was a Mercedes">
+      <figcaption>We owned the first Audi I ever saw in the US &ndash; everyone thought it was a Mercedes</figcaption>
+    </figure>
+  </div>
+
+  <p>But for the most part, our cars weren&rsquo;t very flashy. Below is a photo of dad, mom, and Tim standing next to my VW squareback that they decorated in honor of my high school graduation. The license plate &ldquo;W1-STB&rdquo; with a lightning bolt was his long-held ham radio operator call sign &mdash; something he&rsquo;d had since he was young, calling random people around the world on special radio frequencies.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image21.jpg" alt="VW squareback, high school graduation, W1-STB ham radio plate">
+      <figcaption>My VW squareback decorated for graduation &mdash; license plate &ldquo;W1-STB&rdquo; (lightning bolt) was his ham radio call sign</figcaption>
+    </figure>
+  </div>
+</section>
+</div>
+
+<!-- FAMILY LIFE -->
+<div class="container">
+<section>
+  <span class="section-label">Newtown &middot; Life on the Lake</span>
+  <h2>Family Life</h2>
+
+  <p>Of course he supported us on our various pursuits &mdash; band and sports, no matter how goofy we looked. And he let Shaler get all sorts of animals including cats (4), a dog, a raccoon, and a few rabbits.</p>
+
+  <div class="photo-pair photo-pair-natural">
+    <figure>
+      <img src="images/image22.jpg" alt="Cheering us on">
+      <figcaption>Supporting us no matter what</figcaption>
+    </figure>
+    <figure>
+      <img src="images/image32.jpg" alt="Abbott Rabbit">
+      <figcaption>Abbott Rabbit</figcaption>
+    </figure>
+  </div>
+
+  <p>And we enjoyed life on the lake with several boats just down the hill from our house.</p>
+
+  <div class="photo-pair">
+    <figure>
+      <img src="images/image16.jpg" alt="Lake house and boats" style="object-position: top;">
+      <figcaption>Panda dancing with Cisco the Raccoon.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/image25.jpg" alt="The lake in summer">
+      <figcaption>Summer on the lake</figcaption>
+    </figure>
+  </div>
+
+  <p>When dad visited mom, Ryan, and me once in Reading, I had him narrate some of our 8mm films. Here is one of those narrations of scenes from our time in Newtown in 1972.</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/ryNQ0zGiykw" title="Watch: Dad Narrating Home Movies &ndash; Newtown 1972" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <p class="video-caption">Watch: Dad Narrating Home Movies &ndash; Newtown 1972</p>
+  </div>
+</section>
+</div>
+
+<!-- LATER YEARS -->
+<div class="container">
+<section>
+  <span class="section-label">The Full Story</span>
+  <h2>Later Years &amp; Struggles</h2>
+
+  <p>Those are some of the highlights of things he did and achieved during his life, but as I mentioned, he also struggled with mental illness for many years. He was diagnosed with bipolar disorder (manic depression). I just learned from Bunga that she could see evidence of problems when they were married &ndash; at 22 years old. She said she felt her role was to &ldquo;always pick him up&rdquo; because it started as depressive episodes. It was later that the &ldquo;highs&rdquo; became evident.</p>
+
+  <p>Bunga told me that at his job at Norden they were aware of his issues, and the same was true of Computer Optics, but in both cases he held patents for key parts of their systems so he was still uniquely valuable to the companies despite his instability. During his highs he was often bouncing off the walls and doing things that were irrational and inappropriate. For example, he left mom at one point and lived on a small sailboat that he named <em>&ldquo;Visa&rdquo;</em> in honor of how he purchased it.</p>
+
+  <p>His lows were even worse. He was hospitalized multiple times &ndash; sometimes for weeks &ndash; and was put on a variety of medications. He didn&rsquo;t like the way they made him feel so his later life was marked by frequent moves and problems. He and Bunga got divorced in 1982.</p>
+
+  <p>At that point mom had been through so many years of turbulence &ndash; it was helpful for her to break free. Fortunately they remained close and cordial, which meant we could still have holidays together. Shaler, Tim, and I all pitched in to help through various crises including middle-of-the-night rescues and hospital admissions.</p>
+
+  <div class="pull-quote">
+    <p>Bunga deserves a special thank you from all of us for the way she made our life seem normal despite all of the dramatic ups and downs and financial distress. She helped us make it through by pursuing her own career as an administrator for the Connecticut Department of Mental Retardation &mdash; commuting from Newtown to East Hartford every day, about 60 miles each way.</p>
+  </div>
+
+  <p>Dad continued playing music even after his diagnosis. He was part of a band that played at Arthur&rsquo;s Tavern in New York City every Sunday night. Shaler wrote a very moving and illustrative piece about this period of his life.</p>
+
+  <div class="photo-full">
+    <figure>
+      <img src="images/image2.png" alt="Later years jazz">
+      <figcaption>Music stayed with him until the end</figcaption>
+    </figure>
+  </div>
+
+  <a class="link-card" href="https://medium.com/the-narrative-arc/dixieland-sundays-at-arthur-s-tavern-where-my-father-played-joyful-jazz-9ad4a8bd3b86" target="_blank">
+    <span class="lc-icon">&#128221;</span>
+    <div>
+      <span class="lc-label">Read Shaler&rsquo;s Essay: &ldquo;Dixieland Sundays at Arthur&rsquo;s Tavern&rdquo;</span>
+      <div class="lc-desc">A moving piece about dad&rsquo;s Sunday nights playing jazz in New York City &mdash; on Medium</div>
+    </div>
+  </a>
+</section>
+</div>
+
+<!-- BIRTHDAY CLOSE -->
+<div class="birthday-close">
+  <div class="close-text">Happy 90th Birthday, Panda.</div>
+  <div class="close-date">March 7, 2026 &middot; Thanks for the gifts you&rsquo;ve given us</div>
+</div>
+
+<div class="container">
+  <div class="photo-full" style="padding: 40px 0 0;">
+    <figure>
+      <img src="images/image39.jpg" alt="Panda">
+      <figcaption>Panda</figcaption>
+    </figure>
+  </div>
+  <div class="photo-full" style="padding: 24px 0 40px;">
+    <figure>
+      <img src="images/wedding_1987.jpg" alt="Family at the wedding, 1987">
+      <figcaption>Dad goofing off at our wedding.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- IN MEMORIAM -->
+<div class="container">
+<section>
+  <span class="section-label">In Memoriam</span>
+  <h2>Peter Williams &mdash; A Remembrance by Dick Voigt</h2>
+
+  <div class="memorial">
+    <p class="memorial-byline">From Yale Class Notes, written by Dick Voigt &mdash; pianist, bandmate, and closest friend for forty years</p>
+
+    <p>The quality of a person&rsquo;s life is often measured somewhat by the circumstances of the end of a life, by the way in which a person faces his or her own death. Pete Williams, the closest of my friends for forty years, faced his death from cancer of the bile duct with courage, grace, and determination to make every remaining day count until he passed on in my presence alone at Calvary Hospital in the Bronx. His children arrived at the hospital ten minutes after Pete died. It would not surprise me if he chose the moment of his passing in order to spare his family the trauma of his final minutes.</p>
+
+    <p>I met Pete Williams in May of 1953 at a Jazz Concert at the Salisbury School in Salisbury, Connecticut as I was finishing up my final month at nearby Kent School. The concert was hosted by Hop Rudd (a Yale Alumnus), drummer and father of Roswell Rudd who graduated from Yale in 1958. Also present was Lee Lorenz from Greenwich, Connecticut. Lee became the original cornetist in Eli&rsquo;s Chosen Six, Pete was the original and only clarinetist and soprano saxophonist in the band.</p>
+
+    <p>The deep friendships formed by band members in the subsequent years at Yale provided the basis for lifelong relationships and musical collaboration up to the present time, excluding the loss of Peter to us in 1994. The five remaining members of Eli&rsquo;s Chosen Six meet to renew our friendships and make music together at reunions and parties at one of our homes.</p>
+
+    <p>Pete, whose father was Chauncey Williams, also a Yalie, grew up in New Canaan, Connecticut along with his brother Bill who also attended Yale in the 1950s. Pete married his New Canaan sweetheart, Margery Baker, in 1957, the same year many of our classmates married, wisely or unwisely. Pete and Margie, who soon moved to Wilton, became among the closest friends of my wife and myself who lived next door in Weston.</p>
+
+    <p>For a number of years, Pete worked as an engineer for Norden Aircraft, also in Wilton, while playing gigs in a number of Dixieland bands in Connecticut and New York. Pete was as good a reed man as there was at the time in spite of not being able to read music. While at Yale, he was a big fan of our football team and joined the Yale Marching Band in order to see all of the home games and get a free ride to the away games of our championship 1957 team. Anyone with a trained musical ear may have noticed that Pete tootled away, doing his own thing, as the band marched on down the field. His improvisations were never so far off the mark to get him fired from the band, but he was marching to his own cosmic clarinetist nevertheless.</p>
+
+    <p>Pete and Margie raised a beautiful daughter and two fine sons, but their marriage did come apart in the mid-1980s. In those years, they had moved to Newtown, Connecticut where a big jazz party was held every Labor Day Weekend. About that time, Pete and I were also playing at Arthur&rsquo;s Tavern in the West Village in New York City every Sunday night in Lee Lorenz&rsquo; band, The Creole Cookin&rsquo; Jazz Band.</p>
+
+    <p>After Pete&rsquo;s divorce, he moved to Garrison, New York. On Sundays, he would drive to New City, NY where my wife Elisabeth and I have lived for decades, join us for dinner, give us the &ldquo;latest&rdquo; news headlines which we had heard days before, and then join me for the drive to Arthur&rsquo;s Tavern.</p>
+
+    <p>Pete wouldn&rsquo;t mind my sharing the news that after a number of personal breakdowns, I did help him to get active in a twelve-step recovery program which he maintained faithfully until he died. Sometimes Pete drove us in to Arthur&rsquo;s on a Sunday night. He rarely drove more than 40 miles per hour. He had a sticker on his rear bumper which read, &ldquo;Honk if You&rsquo;re a Friend of Bill W&rsquo;s.&rdquo; Each time we crossed the GW Bridge, the cars behind us would honk repeatedly. Pete always said, &ldquo;Boy, there are lots of people on this bridge who are in the program.&rdquo; I always said, &ldquo;Pete, if you&rsquo;d drive faster than 35 miles per hour, they&rsquo;d stop honking.&rdquo;</p>
+
+    <p>I wouldn&rsquo;t say that Pete was crazy. I would say that he was different. On the way back from Arthur&rsquo;s, we&rsquo;d stop at the same diner for breakfast at 2 AM. Our regular waitress, Kathy, also in recovery, would invariably start a dialogue with Pete which would have had both of them locked up if overheard by either a shrink or a cop.</p>
+
+    <p>Pete&rsquo;s final years were spent working for the Fellowship of Reconciliation in Nyack and the Rockland County Council on Alcoholism as a computer troubleshooter. With about three years of recovery under his belt, a doctor discovered cancer in his bile duct, which required frequent chemotherapy and eventually surgery, none of which could halt the ravages of his disease. Most of his final year was spent in our home, Good Samaritan Hospital in Suffern, New York, and in a small rented apartment in Piermont, NY. He was brave until the end, walking in and out of the hospital up until the last week of his life.</p>
+
+    <p>A county social worker arranged for him to end his days at Calvary without cost. He died in that extraordinary environment with a beatific expression on his face. I held his hand until he took his last breath. It was a privilege to remain his best friend to the end.</p>
+
+    <p>A few weeks after Pete died, more than 100 friends and family met in the Fellowship of Reconciliation&rsquo;s Peace Room to hear 20 musicians &ldquo;play him off&rdquo; as they have done in New Orleans for well over a century. Pete would have greatly enjoyed his own memorial service. His remains are buried on the grounds of the Fellowship of Reconciliation in an area overlooking the beautiful Hudson River.</p>
+
+    <p><strong>Pete was one of a kind. I think of him often.</strong></p>
+  </div>
+</section>
+</div>
+
+<footer>
+  <p>Peter &ldquo;Panda&rdquo; Williams &middot; March 7, 1936 &ndash; January 1994 &middot; Made with love by his family</p>
+</footer>
+
+
+<!-- LIGHTBOX -->
+<div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true">
+  <span class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script>
+  const overlay = document.getElementById('lightbox');
+  const lbImg   = document.getElementById('lightbox-img');
+
+  document.querySelectorAll('figure img').forEach(img => {
+    img.addEventListener('click', () => {
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      overlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  function closeLightbox() {
+    overlay.classList.remove('active');
+    document.body.style.overflow = '';
+    lbImg.src = '';
+  }
+
+  overlay.addEventListener('click', closeLightbox);
+  document.getElementById('lightbox-close').addEventListener('click', e => {
+    e.stopPropagation();
+    closeLightbox();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
+  lbImg.addEventListener('click', e => e.stopPropagation());
+</script>
+</body>
+</html>
